@@ -1,0 +1,6 @@
+*.db
+*.class
+__pycache__/
+.pytest_cache/
+.env
+java-producer/target/
